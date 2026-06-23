@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Screenshots (test artifacts)
+screenshots/
+
+# Claude Code internals
+.claude/
+.superpowers/
+.gstack/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
